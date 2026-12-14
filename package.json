@@ -1,0 +1,1 @@
+{"description":"Dawncatch Ledger — an original one-day fishing game for the browser.","license":"MIT","name":"dawncatch-ledger","private":true,"scripts":{"check":"node main.ts --check"},"type":"module","version":"1.0.0"}
